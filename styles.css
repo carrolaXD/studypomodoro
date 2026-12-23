@@ -12,6 +12,7 @@
   --text: #f5f3f6;
   --muted: #b8b4c1;
   --coral: #ff7978;
+  --coral-hover: #ffa09a;
   --blue: #98cfff;
   --ease-out: cubic-bezier(.2,.75,.22,1);
   font: 100%/1.5 "DM Sans", "Segoe UI", sans-serif;
@@ -59,12 +60,26 @@ h2 { font-size: clamp(2.45rem, 4.15vw, 4.15rem); }
   cursor: pointer;
 }
 .store {
+  position: relative;
+  isolation: isolate;
   margin-top: 27px;
   border-color: #ffa4a1;
   background: linear-gradient(180deg, #ff8e8a, var(--coral) 64%, #f17172);
   box-shadow: inset 0 1px 0 #ffcfce77, 0 2px 7px #0005;
 }
-.store:hover, form button:hover { background: #ffa09a; color: #241417; }
+.store::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--coral-hover);
+  opacity: 0;
+  pointer-events: none;
+}
+.store:hover { color: #241417; }
+.store:hover::before { opacity: 1; }
+form button:hover { background-color: var(--coral-hover); }
 .store:active { transform: translateY(1px); box-shadow: inset 0 1px 3px #8a3a3b50; }
 .ms { display: grid; grid-template-columns: repeat(2, 6px); gap: 1.5px; }
 .ms i { height: 6px; background: currentColor; }
@@ -379,6 +394,7 @@ footer a, footer p { font-size: .89rem; color: var(--muted); }
   .media-toggle span { transition: opacity .2s, transform .25s var(--ease-out), background-color .2s, border-color .2s; }
   .clip[data-started] .demo-poster { transition: opacity .7s ease, visibility 0s .7s; }
   a, button { transition: background-color .2s, color .2s, border-color .2s; }
+  .store::before { transition: opacity .2s; }
   @supports (animation-timeline: view()) {
     .app-stage { view-timeline-name: --window-enter; }
     .app-window {
