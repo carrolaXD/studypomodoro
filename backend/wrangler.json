@@ -2,6 +2,7 @@
   "name": "studypomodoro-feedback",
   "main": "worker.mjs",
   "compatibility_date": "2026-05-03",
+  "compatibility_flags": ["fetch_redirect_error"],
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": false },
