@@ -45,7 +45,7 @@ Study Pomodoro is built around a simple routine: focused work, a real break, the
 
 Less window. More workspace. Mini mode keeps the time, playback controls and progress in view, without covering the work you sat down to do. You can also lock its position.
 
-[![Study Pomodoro in Mini Mode beside study notes](assets/demos/mini-desktop.webp)](https://carrolaxd.github.io/studypomodoro/#features)
+[![Study Pomodoro in Mini Mode beside study notes](assets/demos/mini-desktop.webp)](https://studypomodoro.pcarrola.com/#features)
 
 ## Sounds and statistics
 
@@ -90,4 +90,4 @@ Focus overtime is optional and only applies to focus sessions. It keeps counting
 
 Found something that could work better? Use the feedback option inside the app. If you enjoy Study Pomodoro, a [Microsoft Store review](https://apps.microsoft.com/detail/9PL141D6MJLR?cid=github-readme) or [a coffee on Ko-fi](https://ko-fi.com/ByCarrola) helps support its development.
 
-[Website](https://carrolaxd.github.io/studypomodoro/) · [Privacy policy](https://carrolaxd.github.io/studypomodoro/privacy/) · [Ko-fi](https://ko-fi.com/ByCarrola) · [Microsoft Store](https://apps.microsoft.com/detail/9PL141D6MJLR?cid=github-readme)
+[Website](https://studypomodoro.pcarrola.com/) · [Privacy policy](https://studypomodoro.pcarrola.com/privacy/) · [Ko-fi](https://ko-fi.com/ByCarrola) · [Microsoft Store](https://apps.microsoft.com/detail/9PL141D6MJLR?cid=github-readme)
